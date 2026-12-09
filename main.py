@@ -15,7 +15,7 @@ pedidos = [
         "id": 2002,
         "data": date(2026, 8, 26),
         "quantidade": 8,
-        "status": "pedente",
+        "status": "pendente",
         "valor": 23.90
     },
 
